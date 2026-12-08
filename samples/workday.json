@@ -1,0 +1,20 @@
+{
+  "recordings": [
+    {"recording_id": "R1", "version": "v1", "samples": [11, 22, 33]},
+    {"recording_id": "R2", "version": "v1", "samples": [44, 55]}
+  ],
+  "clips": [
+    {"recording_id": "R1", "version": "v1", "clip_id": "A", "start": 1, "stop": 3},
+    {"recording_id": "R1", "version": "v1", "clip_id": "B", "start": 0, "stop": 2},
+    {"recording_id": "R2", "version": "v1", "clip_id": "C", "start": 0, "stop": 2}
+  ],
+  "proofs": [
+    {"proof_id": "P1", "revision": "r1", "clips": [
+      {"recording_id": "R1", "version": "v1", "clip_id": "A"},
+      {"recording_id": "R1", "version": "v1", "clip_id": "B"}
+    ]},
+    {"proof_id": "P2", "revision": "r1", "clips": [
+      {"recording_id": "R2", "version": "v1", "clip_id": "C"}
+    ]}
+  ]
+}
